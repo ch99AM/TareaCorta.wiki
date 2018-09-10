@@ -1,3 +1,0 @@
-no se
-tampoco
-menos
